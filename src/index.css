@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Garante que a base do site nunca seja branca */
+html,
+body,
+#root {
+  min-height: 100vh;
+  background-color: #c9184a;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Animação suave e infinita do gradiente romântico */
+.bg-animated-gradient {
+  background: linear-gradient(-45deg, #ff4d6d, #ff758f, #ff8fa3, #c9184a);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
